@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S-Media</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>S-Media 💬</h1>
+            <nav>
+                <button id="logout-btn" style="display:none;">Logout</button>
+                <button id="login-link">Login/Register</button>
+                <a href="#" id="profile-link" style="display:none;">Profile</a>
+            </nav>
+        </div>
+    </header>
+    <div id="notification-bar" style="position: fixed; top: 0; left: 0; right: 0; padding: 10px; text-align: center; color: white; display: none; z-index: 1000;"></div>
+    
+
+    <main class="container">
+        
+        <section id="auth-section" class="card">
+            <h2>Join S-Media</h2>
+            <form id="auth-form">
+                <input type="text" id="auth-username" placeholder="Username" required>
+                <input type="email" id="auth-email" placeholder="Email (Register only)">
+                <input type="password" id="auth-password" placeholder="Password" required>
+                <button type="submit" id="auth-submit-btn">Login</button>
+                <p id="auth-toggle-text">Don't have an account? <a href="#" id="toggle-register">Register</a></p>
+                <p id="auth-message" class="error-text"></p>
+            </form>
+        </section>
+
+        <section id="new-post-section" class="card" style="display:none;">
+            <h2>What's on your mind?</h2>
+            <form id="new-post-form">
+                <textarea id="post-content" placeholder="Share your thoughts..." required></textarea>
+                <button type="submit" class="primary-btn">Post</button>
+            </form>
+        </section>
+
+        <section id="feed-section">
+            <h2>Global Feed</h2>
+            <div id="posts-container" class="feed">
+                <p id="loading-message">Loading posts...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

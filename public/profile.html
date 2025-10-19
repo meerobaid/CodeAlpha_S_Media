@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="profile-title">User Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>S-Media 💬</h1>
+            <nav>
+                <a href="/" class="primary-btn">Feed</a>
+            </nav>
+        </div>
+    </header>
+    <div id="notification-bar" style="position: fixed; top: 0; left: 0; right: 0; padding: 10px; text-align: center; color: white; display: none; z-index: 1000;"></div>
+    
+
+    <main class="container">
+        <section id="profile-card" class="card">
+            <h2 id="profile-username">Loading User...</h2>
+            <p id="profile-bio" style="color: var(--secondary-color); margin-bottom: 15px;"></p>
+            <button id="edit-bio-btn" style="display:none;" class="action-btn">Edit Bio</button>
+            
+            <div class="profile-stats" style="display: flex; gap: 20px; margin: 10px 0;">
+                <span id="stat-posts">0 Posts</span>
+                <span id="stat-followers">0 Followers</span>
+                <span id="stat-following">0 Following</span>
+            </div>
+
+            <button id="follow-btn" class="primary-btn" style="display:none;">Follow</button>
+            <p id="auth-message" class="error-text"></p>
+        </section>
+        
+        <section id="user-posts-section">
+            <h3>Posts by <span id="posts-username">User</span></h3>
+            <div id="user-posts-container" class="feed">
+                <p>Loading posts...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/profile.js"></script> 
+    </body>
+</html>
